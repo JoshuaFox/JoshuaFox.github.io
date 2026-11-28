@@ -32,7 +32,7 @@ lang: yi
     היות ועס פֿעלט אַ סטאַנדאַרד פֿאַר „חסידיש“, האָב איך געניצט די פֿאַנעטיק פֿון „דרומדיק־ייִדיש“, לױט דער שיטה פֿון פּראָפֿעסאָר דוד כּצן אין זײַן „ווילנער ווערטערבוך“,
    </span>
    <span style="text-decoration-skip-ink:none;-webkit-text-decoration-skip:none;color:#1155cc;text-decoration:underline">
-    <a href="https://www.google.com/url?q=https://www.yiddishculturaldictionary.com/&amp;sa=D&amp;source=editors&amp;ust=1795560498601840&amp;usg=AOvVaw0OFOUj-B4yuudq7ravMS0t" style="color:inherit;text-decoration:inherit">
+    <a href="https://www.google.com/url?q=https://www.yiddishculturaldictionary.com/&amp;sa=D&amp;source=editors&amp;ust=1795900083234489&amp;usg=AOvVaw3dyDnmogl0H-VHQTUZhgW6" style="color:inherit;text-decoration:inherit">
      דעם ייִדיש קולטורעלן װערטערבוך
     </a>
    </span>
