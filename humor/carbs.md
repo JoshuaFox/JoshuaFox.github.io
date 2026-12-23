@@ -276,7 +276,7 @@ Carbs might taste good, but paradoxically, eating them brings hunger, since, whe
 
 In the time of Nechemyah, when the Jewish people were mired in intermarriage and straying from the spiritual path, some pathetic carb addicts sank so low that they cried out in anguish, because they had descended to the point of taking grain and eating it ותהי צעקת העם גדולה ויש אשר אמרים נקחה דגן ונאכלה (Nechemyah 5:1-2). The pious leader Nechemyah set them aright with his personal example, as he and other righteous Jews abstained from bread, in contrast to the bread-eating wicked governors who came before: אני ואחי לחם הפחה לא אכלתי (ibid., v. 14). 
 
-Compare that to the corrupt worshippers and their corrupt bread in Malachi’s accusation: מגישים על מזבחי לחם — מגואל. הקריבהו נא לפחתך “You offer up bread on my altar—it is defiled. So go ahead, offer it to *your* governor” (Malachi 1:7-8)! 
+Compare that to the corrupt worshippers and their corrupt bread in Malachi’s accusation (1:7): מגישים על מזבחי לחם — מגואל.  “You offer up bread on my altar — it is defiled!   
 
 ## Lies and treachery
 

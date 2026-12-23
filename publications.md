@@ -13,13 +13,12 @@ Here are my technical articles and talks over the years, recently about cloud an
 ## 2026
 
 
-* ["Optimizing ML costs with Gemini Enterprise Agent Platform: A FinOps methodology "](https://cloudonair.withgoogle.com/events/summit-tel-aviv-2026), ever-updated versions: Google Cloud Summit Tel Aviv; Google Dev Group Gothenburg Sweden
+* ["Optimizing ML costs with Gemini Enterprise Agent Platform: A FinOps methodology "](https://cloudonair.withgoogle.com/events/summit-tel-aviv-2026), ever-updated versions: Google Cloud Summit Tel Aviv; Google Dev Groups in Gothenburg, Sweden and Thessalonika, Greece.
 > A practical GenAI FinOps methodology specifically tailored for Google Cloud's Gemini Enterprise Agent Platform. We will cover how to achieve precise cost attribution using native Vertex AI tags, and how to utilize eBPF for deep, kernel-level network tracking when shared LLM gateways or Kubernetes clusters obscure traffic sources.  
 
 * ["Don’t Lose Your GPUs During Maintenance on Google Cloud: Secure Capacity with GCP Reservations
 "](https://www.doit.com/blog/dont-lose-your-gpus-during-maintenance-on-google-cloud)
 > Yet you can lose your GPUs on  maintenance of underlying hardware, or when you manually stop your instance to perform routine tasks. Here is how to avoid that.
-
 
 * "Optimizing AI Costs with SageMaker and Bedrock: A FinOps Methodology", AWS CEE Budapest.
 > Techniques and principles for coat optimization in AI and ML, including cost attribution on the level of the task, not the token; and eBPF inspection for no-tagging allocation. 
