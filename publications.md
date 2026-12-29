@@ -12,7 +12,6 @@ Here are my technical articles and talks over the years, recently about cloud an
 
 ## 2026
 
-
 * ["Optimizing ML costs with Gemini Enterprise Agent Platform: A FinOps methodology "](https://cloudonair.withgoogle.com/events/summit-tel-aviv-2026), ever-updated versions: Google Cloud Summit Tel Aviv; Google Dev Groups in Gothenburg, Sweden and Thessalonika, Greece.
 > A practical GenAI FinOps methodology specifically tailored for Google Cloud's Gemini Enterprise Agent Platform. We will cover how to achieve precise cost attribution using native Vertex AI tags, and how to utilize eBPF for deep, kernel-level network tracking when shared LLM gateways or Kubernetes clusters obscure traffic sources.  
 
@@ -22,9 +21,6 @@ Here are my technical articles and talks over the years, recently about cloud an
 
 * "Optimizing AI Costs with SageMaker and Bedrock: A FinOps Methodology", AWS CEE Budapest.
 > Techniques and principles for coat optimization in AI and ML, including cost attribution on the level of the task, not the token; and eBPF inspection for no-tagging allocation. 
-
-* ["Kubernetes Scaling for Savings and Stability: Beyond HPA and VPA"](https://youtu.be/me6U2iMklVw?si=AIvKwSmcQB-SiuSC), Conf42 Observability.
-> Learn how to unify the different types of autoscalers across multiple dimensions of metrics.
 
 * ["Fine-Grained Pod-Scaling in Kubernetes: Beyond HPA and VPA"](https://c.perfectscale.io/blog/fine-grained-pod-scaling-in-kubernetes-beyond-hpa-and-vpa)
 > Standard HPA and VPA fall short for complex workloads. Discover how multi-layered telemetry and in-place pod resizing enable precise, workload-aware Kubernetes autoscaling.
